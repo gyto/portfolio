@@ -1,0 +1,67 @@
+.portfolio {
+    flex: 0 0 100%;
+    margin-top: 64px;
+    padding: 0 48px;
+    @include maxW(1000px) {
+        padding: 0 32px;
+    }
+    @include small-phone {
+        padding: 0 16px;
+    }
+}
+.portfolio__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    @include maxW(701px) {
+        grid-template-columns: 1fr;
+    }
+}
+.portfolio__card {
+    > a, > div {
+        display: block;
+        height: 100%;
+        padding-bottom: 16px;
+        background: $white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+        text-decoration: none;
+        transition: box-shadow 150ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    > a:hover {
+        color: $ink;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        object-position: top;
+        border-bottom: 1px solid rgba($ink, 0.08);
+        margin-bottom: 12px;
+    }
+}
+.portfolio__card--featured {
+    grid-column: 1 / -1;
+    img {
+        aspect-ratio: 2 / 1;
+    }
+}
+.portfolio__name,
+.portfolio__meta {
+    display: block;
+    padding: 0 16px;
+}
+.portfolio__name {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 22px;
+}
+.portfolio__meta {
+    font-size: 13px;
+    line-height: 20px;
+    color: $gray;
+}

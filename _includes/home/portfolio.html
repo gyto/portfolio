@@ -1,0 +1,17 @@
+<section class="portfolio">
+  <div class="hero_title">
+    <div class="hero_icon">{% include icon.html name="layout-grid" px=22 %}</div>
+    <h3 class="hero_text"><span>Portfolio</span></h3>
+  </div>
+  <ul class="portfolio__grid">
+    {% for p in site.data.portfolio %}
+    <li class="portfolio__card{% if p.featured %} portfolio__card--featured{% endif %}">
+      {% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{% else %}<div>{% endif %}
+        <img src="{{ p.image | prepend: '/assets/images/projects/' | relative_url }}" alt="{{ p.name }} home page" width="{% if p.featured %}1280{% else %}800{% endif %}" height="{% if p.featured %}800{% else %}500{% endif %}" loading="lazy">
+        <span class="portfolio__name">{{ p.name }}</span>
+        <span class="portfolio__meta">{{ p.note }}</span>
+      {% if p.url %}</a>{% else %}</div>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>

@@ -1,0 +1,20 @@
+- name: OCWatchGuy
+  note: ocwatchguy.com · personal project, custom e-commerce in production
+  url: https://www.ocwatchguy.com/
+  image: ocwatchguy.jpg
+  featured: true
+- name: Ling & Son
+  note: lingsonwatchrepair.com
+  url: https://www.lingsonwatchrepair.com/
+  image: ling.jpg
+- name: Arax Windows Work
+  note: araxwindows.com
+  url: https://www.araxwindows.com/
+  image: arax.jpg
+- name: Img Linx
+  note: imglinx.io
+  url: http://imglinx.io/login
+  image: imglinx.jpg
+- name: The Prenup Lawyer
+  note: Original build, since replaced
+  image: prenup-lawyer.jpg
