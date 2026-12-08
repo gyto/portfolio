@@ -9,8 +9,9 @@ $black: #000000;
 //   Template Colors
 //===============
 
-$silver: #E5E4E7;
-$dark-green: #88B8B0;
-$light-green: #A9E3D8;
-$blue: #009ACB;
-$gray: #636363;
+$silver: #E5E4E7;       // card
+$dark-green: #88B8B0;   // page
+$blue: #006b8f;         // accent, darkened from #009ACB for 4.7:1 text contrast on the card
+$ink: #222225;          // primary text and rules
+$ink-2: #3d3d42;        // secondary text
+$gray: #5c5c61;         // muted text

@@ -1,0 +1,20 @@
+.contact_list {
+    li {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        font-size: 14px;
+        line-height: 20px;
+        color: $ink-2;
+        + li {
+            margin-top: 12px;
+        }
+    }
+    .icon {
+        color: $gray;
+        margin-top: 1px;
+    }
+    a {
+        overflow-wrap: anywhere;
+    }
+}

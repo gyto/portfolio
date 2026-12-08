@@ -1,25 +1,48 @@
 <section class="work_experience">
   <div class="hero_title">
-    <div class="hero_icon"><i class="fa fa-briefcase fa-lg"></i></div>
-    <h4 class="hero_text"><span>Work Experience</span></h4>
+    <div class="hero_icon">{% include icon.html name="briefcase" px=22 %}</div>
+    <h3 class="hero_text"><span>Work experience</span></h3>
   </div>
   <ul class="hero_list">
     <li>
-      <h6>WebToMed Group, LLC. <span>/ 2016 - Present</span></h6>
-      <p><strong>Front-End Web Developer</strong>
-        Collaborate with internal teams of designers, developers and programmers to build user interface
-        and communicate directly with clients. Ensure project completion within budget and performing
-        quality control to ensure complete client satisfaction. Maintain client expectations and manage
-        project scopes by managing website and application development.</p>
+      <h4>Veryon <span class="hero_list__note">formerly EBIS / Tronair · Remote</span></h4>
+      <p class="hero_list__role">Lead Software Engineer <time>Oct 2025 – Oct 2026</time></p>
+      <p class="hero_list__role">Software Developer <time>Aug 2019 – Oct 2025</time></p>
+      <ul class="hero_list__points">
+        <li>Built a delivery loop with Claude Code and MCP servers (Jira, Figma, GitHub) that turns a routine ticket into a pull request in minutes, which a developer then reviews and merges</li>
+        <li>Built the cloud frontend from scratch over 3 years in Next.js, TypeScript and Tailwind as the only frontend and mobile developer: 100+ modules that moved the company off a legacy Java application</li>
+        <li>Replaced the standalone React Native app with one Next.js + Capacitor app for web, desktop and mobile, with barcode scanning and offline capture for technicians</li>
+        <li>Owned production quality: Sentry triage, root-cause fixes and next-day hotfixes. Post-release support tickets went from 100+ on average to under 10</li>
+        <li>Led 2 developers in the final year: sprint planning, code review, training and documentation</li>
+      </ul>
     </li>
     <li>
-      <h6>WorldWide Sellers <span>/ 2014 - 2016</span></h6>
-      <p><strong>Order Processing / IT / Warehouse Supervisor</strong>
-        Provided technical advice and assistance in operating of new products, maintain Amazon
-        Marketplace and fulfill orders. Assist imaging team members with product styling, prep, and post
-        production. Research and develop ordering system, resulting in increased sales in first month. Also,
-        maintain high level of clients satisfaction by explaining processes in details and following through
-        on all promises.</p>
+      <h4>Personal project</h4>
+      <p class="hero_list__role">Custom e-commerce website in production <time>2016 – Present</time></p>
+      <ul class="hero_list__points">
+        <li>Next.js with server-side rendering, Node.js, Prisma, PostgreSQL and Redis, later moving the backend to Medusa.js</li>
+        <li>Payments (Stripe, PayPal and others), Meilisearch search and Twilio messaging, with features built through Claude Code in reviewed and tested pull requests</li>
+      </ul>
+    </li>
+    <li>
+      <h4>WebToMed, LLC / Vitadox <span class="hero_list__note">Schaumburg, IL</span></h4>
+      <p class="hero_list__role">Frontend Developer <time>Aug 2016 – Aug 2019</time></p>
+      <ul class="hero_list__points">
+        <li>Built user interfaces with internal teams of designers, developers and programmers, working directly with clients from requirements to launch.</li>
+        <li>Delivered projects within budget and led quality control to ensure complete client satisfaction.</li>
+        <li>Managed client expectations and project scope across website and application development.</li>
+        <li>Successfully launched over 100 websites.</li>
+      </ul>
+    </li>
+    <li>
+      <h4>WorldWide Sellers <span class="hero_list__note">Arlington Heights, IL</span></h4>
+      <p class="hero_list__role">Order Processing / IT / Warehouse Supervisor <time>Dec 2014 – Aug 2016</time></p>
+      <ul class="hero_list__points">
+        <li>Provided technical advice and assistance in operating new products, maintained the Amazon Marketplace and fulfilled orders.</li>
+        <li>Assisted imaging team members with product styling, prep, and post-production.</li>
+        <li>Researched and developed an ordering system, resulting in increased sales in the first month.</li>
+        <li>Maintained a high level of client satisfaction by explaining processes in detail and following through on all promises.</li>
+      </ul>
     </li>
   </ul>
 </section>
