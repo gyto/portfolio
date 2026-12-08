@@ -1,45 +1,16 @@
 <section class="portfolio">
   <div class="hero_title">
-    <div class="hero_icon"><i class="fa fa-briefcase fa-lg"></i></div>
-    <h4 class="hero_text"><span>Portfolio</span></h4>
+    <h3 class="hero_text"><span>Portfolio</span></h3>
   </div>
-  <div class="portfolio__wrapper">
-    <div class="portfolio__item">
-      <div class="portfolio__card">
-        <a target="_blank" href="http://www.lingsonwatchrepair.com"><img src="assets/images/www-lingsonwatchrepair-com.jpg" alt="">
-        <span>Ling Son Watch Repair</span></a>
-      </div>
-    </div>
-    <div class="portfolio__item">
-      <div class="portfolio__card">
-        <a target="_blank" href="https://theprenuplawyer.com"><img src="assets/images/www-theprenuplawyer-com.jpg" alt="">
-        <span>The Prenup Lawyer</span></a>
-      </div>
-    </div>
-    <div class="portfolio__item">
-      <div class="portfolio__card">
-        <a target="_blank" href="http://www.ocwatchguy.com"><img src="assets/images/under-repair.jpg" alt="">
-
-        <span>OCWatchGuy</span></a>
-      </div>
-    </div>
-    <div class="portfolio__item">
-      <div class="portfolio__card">
-        <a target="_blank" href="http://www.lunaroyster.com"><img src="assets/images/under-repair.jpg" alt="">
-        <span>Lynar Oyster</span></a>
-      </div>
-    </div>
-    <div class="portfolio__item">
-      <div class="portfolio__card">
-        <a target="_blank" href="https://www.araxwindows.com/"><img src="assets/images/under-repair.jpg" alt="">
-        <span>Arax Windows Works</span></a>
-      </div>
-    </div>
-    <div class="portfolio__item">
-      <div class="portfolio__card">
-        <a target="_blank" href="http://imglinx.io/login"><img src="assets/images/under-repair.jpg" alt="">
-        <span>Img Linx</span></a>
-      </div>
-    </div>
-  </div>
+  <ul class="portfolio__grid">
+    {% for p in site.data.portfolio %}
+    <li class="portfolio__card{% if p.featured %} portfolio__card--featured{% endif %}">
+      {% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{% else %}<div>{% endif %}
+        <img src="{{ p.image | prepend: '/assets/images/projects/' | relative_url }}" alt="{% if p.alt %}{{ p.alt }}{% else %}{{ p.name }} home page{% endif %}" width="{% if p.featured %}1280{% else %}800{% endif %}" height="{% if p.featured %}640{% else %}500{% endif %}" loading="lazy">
+        <span class="portfolio__name">{{ p.name }}</span>
+        <span class="portfolio__meta">{{ p.note }}</span>
+      {% if p.url %}</a>{% else %}</div>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
 </section>

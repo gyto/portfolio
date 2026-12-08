@@ -1,0 +1,12 @@
+.header {
+    @extend %grid;
+    padding-top: 32px;
+}
+.header__logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+}

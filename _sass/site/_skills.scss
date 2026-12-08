@@ -1,0 +1,28 @@
+.skills {
+    margin: 0;
+    > div {
+        display: grid;
+        grid-template-columns: 148px 1fr;
+        gap: 16px;
+        padding: 12px 0;
+        border-top: 1px solid $hairline;
+        &:last-child {
+            border-bottom: 1px solid $hairline;
+        }
+        @include maxW(480px) {
+            grid-template-columns: 1fr;
+            gap: 2px;
+        }
+    }
+    dt {
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 22px;
+    }
+    dd {
+        margin: 0;
+        font-size: 14px;
+        line-height: 22px;
+        color: $ink-2;
+    }
+}

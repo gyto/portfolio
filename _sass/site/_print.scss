@@ -1,0 +1,102 @@
+// Print / "Save as PDF": a plain one-column résumé, no portfolio, buttons or background
+@media print {
+    @page {
+        margin: 0.5in;
+    }
+    html, body {
+        background: $white !important;
+        font-size: 10pt;
+    }
+    .header,
+    .portfolio,
+    .profile__img,
+    .profile__actions,
+    .contact_me .hero_title,
+    .contact_list .icon {
+        display: none !important;
+    }
+    .wrapper {
+        display: block;
+        width: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        border-radius: 0;
+        background: $white;
+    }
+    .wrapper__aside,
+    .wrapper__content {
+        padding: 0;
+        border: 0;
+        margin: 0;
+    }
+    .wrapper__sticky {
+        position: static;
+    }
+    .profile__name:before {
+        display: none;
+    }
+    .profile__name,
+    .profile__first_name,
+    .profile__last_name {
+        display: inline;
+        font-size: 22pt;
+        letter-spacing: 0.04em;
+        padding: 0;
+        background: none;
+    }
+    .profile__first_name {
+        margin-right: 0.3em;
+    }
+    .profile__profession {
+        margin-top: 4pt;
+    }
+    .profile .hero_title {
+        display: none;
+    }
+    .contact_list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2pt 16pt;
+        margin: 8pt 0 0;
+        li + li {
+            margin-top: 0;
+        }
+    }
+    a {
+        text-decoration: none;
+        color: $ink;
+    }
+    section + section,
+    .wrapper__sticky section + section {
+        margin-top: 16pt;
+    }
+    .wrapper__content {
+        margin-top: 16pt;
+    }
+    .hero_title {
+        margin-bottom: 8pt;
+    }
+    .hero_text span {
+        background: $white;
+    }
+    .hero_list > li + li {
+        margin-top: 10pt;
+    }
+    .hero_list > li,
+    .skills > div {
+        break-inside: avoid;
+    }
+    .skills > div {
+        padding: 4pt 0;
+    }
+    .hero_list p,
+    .hero_list__points li,
+    .skills dt,
+    .skills dd,
+    .small-text,
+    .contact_list li {
+        font-size: 9.5pt;
+        line-height: 1.4;
+    }
+}

@@ -1,59 +1,66 @@
 .portfolio {
-    width   : 100%;
-    padding : 40px 50px 0;
-    @include sm {
-        padding : 20px 30px 0;
+    flex: 0 0 100%;
+    margin-top: 64px;
+    padding: 0 48px;
+    @include maxW(1000px) {
+        padding: 0 32px;
     }
     @include small-phone {
-        padding: 20px 15px 0;
+        padding: 0 16px;
     }
 }
-.portfolio__wrapper {
-    display         : flex;
-    justify-content : flex-start;
-    margin-right    : -10px;
-    margin-left     : -10px;
-    max-width       : 100%;
-    flex-wrap       : wrap;
-    @include sm {
-        justify-content : center;
-        margin-left     : 0;
-        margin-right    : 0;
-    }
-}
-.portfolio__item {
-    flex          : 0 0 (100%/3);
-    max-width     : (100%/3);
-    padding-left  : 10px;
-    padding-right : 10px;
-    margin-bottom : 15px;
-    @include sm {
-        max-width : 50%;
-        flex      : 0 0 50%;
-    }
+.portfolio__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
     @include maxW(701px) {
-        max-width : 100%;
-        flex      : 0 0 100%;
+        grid-template-columns: 1fr;
     }
 }
 .portfolio__card {
-    box-shadow       : 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 1px 5px 0 rgba(0, 0, 0, 0.12), 0 3px 1px -2px rgba(0, 0, 0, 0.2);
-    background-color : $white;
-    border-radius    : 4px;
-    overflow         : hidden;
-    a:hover {
-        text-decoration : none;
+    > a, > div {
+        display: block;
+        height: 100%;
+        padding: 8px 8px 16px;
+        background: $raised;
+        border-radius: 16px;
+        box-shadow: inset 0 0 0 1px $hairline;
+        text-decoration: none;
+        transition: background-color 150ms $ease;
+    }
+    > a:hover {
+        color: $ink;
+        background: darken($raised, 2%);
     }
     img {
-        width      : 100%;
-        height     : auto;
-        //TODO: remove later
-        min-height : 185px;
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        object-position: top;
+        border-radius: 8px;
+        box-shadow: 0 0 0 1px $hairline, 0 1px 2px rgba(31, 27, 22, 0.06);
+        margin-bottom: 12px;
     }
-    span {
-        font-weight : 300;
-        padding     : 10px 14px;
-        text-align  : center;
-        display     : block;
+}
+.portfolio__card--featured {
+    grid-column: 1 / -1;
+    img {
+        aspect-ratio: 2 / 1;
     }
+}
+.portfolio__name,
+.portfolio__meta {
+    display: block;
+    padding: 0 8px;
+}
+.portfolio__name {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 22px;
+}
+.portfolio__meta {
+    @extend %mono;
+    margin-top: 2px;
 }

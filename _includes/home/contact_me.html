@@ -1,9 +1,10 @@
 <section class="contact_me">
   <div class="hero_title">
-    <div class="hero_icon"><i class="fa fa-magnet fa-lg"></i></div>
-    <h4 class="hero_text"><span>Contact Me</span></h4>
+    <h3 class="hero_text"><span>Contact</span></h3>
   </div>
-  <p class="small-text"><strong>m.</strong> <a href="mailto:gyto23@gmail.com">gyto23@gmail.com</a></p>
-  <p><a target="_blank" href="https://www.linkedin.com/in/roman-kovtun/"><i class="fa fa-linkedin fa-lg"></i></a> <a target="_blank" href="https://twitter.com/gyto23"><i class="fa fa-twitter fa-lg"></i></a> <a target="_blank" href="https://www.instagram.com/gyto/"><i class="fa fa-instagram fa-lg"></i></a>
-    <a href="https://github.com/GYTO" target="_blank"><i class="fa fa-github fa-lg"></i></a></p>
+  <ul class="contact_list">
+    <li>{% include icon.html name="map-pin" %}<span>Chicago, IL</span></li>
+    <li>{% include icon.html name="linkedin" %}<a href="https://www.linkedin.com/in/roman-kovtun/" target="_blank" rel="noopener">linkedin.com/in/roman-kovtun</a></li>
+    <li>{% include icon.html name="github" %}<a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">github.com/{{ site.github_username }}</a></li>
+  </ul>
 </section>

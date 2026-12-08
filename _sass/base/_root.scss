@@ -2,24 +2,76 @@
     font-size: 16px;
 }
 body {
-    background-color: $light-green;
-    background-image: linear-gradient($dark-green 60%, $light-green );
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    letter-spacing: 0;
+    color: $ink;
+    // one gradient over the whole page height: teal at the top, green at the bottom
+    background: linear-gradient($teal, $teal-light 40%, $green) $green;
+    min-height: 100vh;
+    font-variant-numeric: tabular-nums;
+    -webkit-font-smoothing: antialiased;
 }
-%fontTitle {
-    font-family: 'Playfair Display', serif;
-    font-weight: 700;
-}
-%fontReg {
-    font-family: 'Asap Condensed', sans-serif;
-    font-weight: normal;
+%mono {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 12px;
+    line-height: 16px;
+    color: $gray;
 }
 a {
-    text-decoration: none;
+    color: $ink;
+    text-decoration: underline;
+    text-decoration-color: rgba($ink, 0.3);
+    text-underline-offset: 3px;
+    transition: color 150ms $ease, text-decoration-color 150ms $ease;
+    &:hover {
+        color: $blue;
+        text-decoration-color: currentColor;
+    }
+    &:focus-visible {
+        outline: 2px solid $blue;
+        outline-offset: 2px;
+        border-radius: 2px;
+    }
 }
 ul {
     list-style: none;
     padding:     0;
     margin:      0;
-    li {
+}
+.icon {
+    flex: none;
+    display: block;
+}
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: 8px;
+    border: 1px solid $hairline;
+    background: $card;
+    color: $ink;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 150ms $ease, border-color 150ms $ease, transform 120ms $ease;
+    &:hover {
+        color: $ink;
+        background: $raised;
+    }
+    &:active {
+        transform: scale(0.98);
+    }
+}
+.button--primary {
+    background: $ink;
+    border-color: $ink;
+    color: $card;
+    &:hover {
+        color: $card;
+        background: #3a342c;
     }
 }
