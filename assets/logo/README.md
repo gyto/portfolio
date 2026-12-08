@@ -7,13 +7,13 @@ RK cut out of a solid disc inside a thin outer ring. The ring repeats the offset
 | File | Use |
 | --- | --- |
 | `rk-symbol.svg` | Master. Ink disc, outer ring, letters are real holes |
-| `rk-symbol-small.svg` | Small-size cut for 48px and below: no ring, larger and heavier letters. Source of the favicons |
+| `rk-symbol-small.svg` | Small-size cut for 48px and below: no ring, larger and heavier letters |
 | `rk-symbol-black.svg` | One color, black |
 | `rk-symbol-white.svg` | Reversed, for dark backgrounds |
 | `rk-symbol-mono-006b8f.svg` | One color in the accent blue |
 | `rk-symbol-app-icon.svg` | Mark on a card-gray tile |
 
-Web icons live at the site root: `favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `site.webmanifest`.
+The site favicon is the profile photo (the original icon set at the site root). The mark is used for the link preview card and the 404 page header.
 
 ## Colors
 
