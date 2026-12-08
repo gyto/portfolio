@@ -1,0 +1,29 @@
+.notfound {
+    @extend %grid;
+    width: 480px;
+    margin-top: 64px;
+    padding: 48px;
+    background: $card;
+    border-radius: 16px;
+    box-shadow: 0 0 0 1px $hairline, 0 8px 24px rgba(31, 27, 22, 0.06);
+    text-align: center;
+    @include maxW(520px) {
+        width: auto;
+        margin: 32px 16px 0;
+        padding: 40px 24px;
+    }
+}
+.notfound__code {
+    @extend %mono;
+    margin-bottom: 8px;
+}
+.notfound__title {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 8px;
+}
+.notfound__text {
+    color: $ink-2;
+    margin-bottom: 24px;
+}
