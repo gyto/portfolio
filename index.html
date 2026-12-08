@@ -1,10 +1,119 @@
 ---
-layout: home
+layout: default
 ---
+<header class="hero">
+  <img class="hero__photo" src="{{ '/assets/images/roman-kovtun.png' | prepend: site.baseurl }}" alt="Roman Kovtun" width="132" height="132">
+  <div>
+    <h1>Roman Kovtun</h1>
+    <p class="hero__title">Lead / Senior Software Engineer · Full Stack · Web and Mobile</p>
+    <p class="hero__meta">Bartlett, IL · open to remote, or hybrid in Chicago</p>
+    <nav class="hero__links" aria-label="Contact">
+      <a href="mailto:gyto23@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/roman-kovtun/">LinkedIn</a>
+      <a href="https://github.com/gyto">GitHub</a>
+    </nav>
+  </div>
+</header>
 
-<h1>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Architecto consectetur, </h1>
+<main>
+  <section aria-labelledby="about">
+    <h2 id="about">About</h2>
+    <p>Lead full stack engineer with 10 years in web development, the last 7 on a B2B SaaS platform used by about 4,000 active users across 200+ aviation maintenance customers. On EBIS (now Veryon), worked with a small product and backend team to take the product from a legacy Java application to one single- and multi-tenant cloud product on web, desktop and mobile. Led the React, Next.js and TypeScript work, rebuilt 100+ modules across the Next.js frontend and the .NET API, shipped monthly releases and led a team of 2 developers.</p>
+    <p>Built a Claude Code automation loop on MCP servers (Jira, Figma, GitHub) that turns a routine ticket into an open pull request in minutes, ready for human review and merge. Pairs that speed with what AI still can't supply: system architecture, product judgment shaped by working directly with customers and product owners, and ownership of quality from code review to production.</p>
+  </section>
 
-<p>Hello! My Name is Roman and I'm a Chicago-based Front End Developer with more that 4 years of experience. I have build amazing websites over those years. I do like to play with code even on vacation. I like to communicate with people, and give them advice to continue their journey. Also, I am familiar with different languages like Ukrainian and Russian.</p>
-<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. At magnam, rem. Aperiam autem eum hic id itaque minus nobis qui quibusdam recusandae repudiandae sapiente, similique, ut voluptates. Fugiat, recusandae vel! Lorem ipsum dolor sit amet, consectetur adipisicing elit. A asperiores consectetur cum dicta dolores obcaecati quis quo quos similique totam, ut voluptates. Architecto commodi consequuntur delectus eaque in quae suscipit.</p>
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
 
-<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. At magnam, rem. Aperiam autem eum hic id itaque minus nobis qui quibusdam recusandae repudiandae sapiente, similique, ut voluptates. Fugiat, recusandae vel! Lorem ipsum dolor sit amet, consectetur adipisicing elit. A asperiores consectetur cum dicta dolores obcaecati quis quo quos similique totam, ut voluptates. Architecto commodi consequuntur delectus eaque in quae suscipit.</p>
+    <article class="job">
+      <div class="job__head">
+        <h3>Veryon <span>(formerly EBIS / Tronair) · Remote</span></h3>
+      </div>
+      <p class="job__role">Lead Software Engineer <time>Oct 2025 – Oct 2026</time></p>
+      <p class="job__role">Software Developer <time>Aug 2019 – Oct 2025</time></p>
+      <ul>
+        <li>Cut routine ticket turnaround from up to an hour to minutes by building a delivery loop with Claude Code and MCP servers (Jira, Figma, GitHub): it reads the ticket and design, implements the change and opens a pull request on its own, which a developer then reviews and merges to master before CI takes it to Azure. Shipped monthly releases with next-day hotfixes together with DevOps, and used the same loop to audit and clean up the codebase after each release, which brought post-release support tickets in HubSpot from an average of 100+ to under 10.</li>
+        <li>Owned production quality for the frontend and mobile app: monitored errors in Sentry, triaged them by how many customers they affected, traced each one to its root cause, shipped the fix, often as a next-day hotfix, including after hours, and followed up with the customer to check the problem was solved.</li>
+        <li>Moved the company off a legacy Java application by building the cloud frontend from scratch over 3 years in Next.js, TypeScript and Tailwind as the only frontend and mobile developer: 100+ modules covering work orders, compliance records, inventory, billing and asset tracking, on an ASP.NET MVC API and MySQL.</li>
+        <li>Led 2 developers in the final year: planned sprints, assigned tasks, reviewed and approved code, trained them on the architecture and release process, and wrote the documentation that made the codebase easy to hand off. Set the rules the team shipped by: code review before any merge to master, two rounds of testing, and fixes confirmed with the customer.</li>
+        <li>Cut two app codebases to one, which removed the need to hire a separate React Native developer, by working with the team to replace the standalone React Native GSE app with a single Next.js + Capacitor app for web, desktop and mobile and adapting the UI to run from one codebase. Features shipped once, MRO customers got a mobile app for the first time, and aircraft and GSE technicians in the hangar and on the ramp got barcode and QR scanning, navigation to equipment, speech-to-text for hands-free entry, and offline capture on record and form screens, designed so changes are held in Redux on the device and sync when the connection returns.</li>
+        <li>Built the data layer on SWR and later moved it to React Query by refactoring components, with optimistic updates and revalidation that keep screens in step with the server, and built the data tables on TanStack Table (react-table). Extended the ASP.NET MVC API with the endpoints new frontend features needed.</li>
+        <li>Built the design system and component library both products run on, with keyboard-accessible components and screen-reader-friendly forms, and backed it with Jest and Playwright tests run in CI on every push to master, with end-to-end tests covering about 60% of the app.</li>
+        <li>Turned customer requests into shipped features with product managers, product owners and the CTO, from scoping to release, and tracked how customers used each feature with Pendo events. One example is the customer portal, a long-requested feature designed and built from the ground up with the product owner and a backend developer, which lets MRO customers send interactive invoices their own customers approve or decline.</li>
+        <li>Secured access for every customer by building login and role-based user permissions across web and mobile, plus single sign-on (SAML SSO) through Azure AD and AWS for customers that required it, so each user saw only the work orders, records and tools their role allowed.</li>
+        <li>Kept work order questions inside the product with real-time chat for technicians, mechanics and office staff (WebSockets, .NET, Firebase push), including attachments and links to work orders and equipment. Also built the in-product knowledge base that answers customer questions and takes load off the customer success team.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job__head">
+        <h3>Personal project <span>· custom e-commerce website in production</span></h3>
+      </div>
+      <p class="job__role"><time>2016 – Present</time></p>
+      <ul>
+        <li>Built on Next.js with server-side rendering, Node.js, Prisma, PostgreSQL and Redis, later moving the backend to Medusa.js, with Sentry for error tracking.</li>
+        <li>Integrated payment providers (Stripe, PayPal and others), search with Meilisearch and Twilio messaging.</li>
+        <li>Set up a scheduled Claude agent that researches changes relevant to the product and files suggested stories for a person to review, and built features with Claude Code from tickets, each through a reviewed and tested pull request.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job__head">
+        <h3>WebToMed, LLC / Vitadox <span>· Schaumburg, IL</span></h3>
+      </div>
+      <p class="job__role">Frontend Developer <time>Aug 2016 – Aug 2019</time></p>
+      <ul>
+        <li>Built user interfaces with internal teams of designers, developers and programmers, working directly with clients from requirements to launch.</li>
+        <li>Delivered projects within budget and led quality control to ensure complete client satisfaction.</li>
+        <li>Managed client expectations and project scope across website and application development.</li>
+        <li>Successfully launched over 100 websites.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job__head">
+        <h3>WorldWide Sellers <span>· Arlington Heights, IL</span></h3>
+      </div>
+      <p class="job__role">Order Processing / IT / Warehouse Supervisor <time>Dec 2014 – Aug 2016</time></p>
+      <ul>
+        <li>Provided technical advice and assistance in operating new products, maintained the Amazon Marketplace and fulfilled orders.</li>
+        <li>Assisted imaging team members with product styling, prep, and post-production.</li>
+        <li>Researched and developed an ordering system, resulting in increased sales in the first month.</li>
+        <li>Maintained a high level of client satisfaction by explaining processes in detail and following through on all promises.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Skills</h2>
+    <dl class="skills">
+      <dt>Frontend</dt><dd>React, Next.js (App Router, server-side and client-side rendering), TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, custom design systems, accessible components, performance audits (Lighthouse, PageSpeed)</dd>
+      <dt>State, data and UI</dt><dd>React Query, SWR, Redux, Zustand, React Hook Form, TanStack Table</dd>
+      <dt>Backend and data</dt><dd>Node.js (Next.js, Express), REST and GraphQL APIs, authentication and role-based access control (RBAC), Auth.js, SSO (SAML, Azure AD, AWS), Prisma, PostgreSQL, MySQL, Redis</dd>
+      <dt>AI and LLMs</dt><dd>Claude Code, OpenAI and Anthropic models through MCP, MCP integrations (Jira, Figma, GitHub), agentic workflows from ticket to production</dd>
+      <dt>Cross-platform</dt><dd>Capacitor (one codebase for web, desktop and mobile), React Native</dd>
+      <dt>Cloud and integrations</dt><dd>Azure, AWS (S3, CloudFront), Vercel, payment systems (Stripe, PayPal, Braintree, Affirm, BitPay, point-of-sale), search (Meilisearch, Algolia), Twilio</dd>
+      <dt>Testing</dt><dd>Jest, React Testing Library, Playwright, unit and end-to-end testing</dd>
+      <dt>Tools and delivery</dt><dd>Git, GitHub Actions, Jenkins, Docker, Sentry, Pendo, Jira, TestFlight, Google Play Console</dd>
+      <dt>Also worked with</dt><dd>C# / .NET, PHP, Ruby, Power BI</dd>
+      <dt>Aviation domain</dt><dd>MRO and GSE maintenance workflows, work orders, compliance records, inventory and parts, asset and equipment tracking, billing</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <ul class="plain">
+      <li><strong>B.S., Web Development and Administration</strong> · DeVry University, Addison, IL · 2019 (GPA 3.9)</li>
+      <li><strong>A.A.S., Web Development, Web Application Development</strong> · Harper College, Palatine, IL · 2016</li>
+    </ul>
+    <h3 class="sub">Certifications</h3>
+    <ul class="plain">
+      <li>Web Development Certificate · Harper College · 2015</li>
+      <li>Computers in Business Certificate · Harper College · 2014</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <a href="mailto:gyto23@gmail.com">gyto23@gmail.com</a> · <a href="https://www.linkedin.com/in/roman-kovtun/">LinkedIn</a> · <a href="https://github.com/gyto">GitHub</a>
+</footer>
