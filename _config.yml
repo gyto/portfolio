@@ -4,28 +4,17 @@ description: >
   Roman Kovtun is a lead full stack engineer with 10 years in web development, the last 7 on a B2B SaaS platform for aviation maintenance. React, Next.js and TypeScript on web, desktop and mobile.
 baseurl: "/portfolio"
 url: "https://gyto.github.io"
-github_username:  gyto
+github_username: gyto
 
-# Build settings
-#markdown: kramdown
-#theme: minima
-#plugins:
-#  - jekyll-feed
 sass:
   sass_dir: _sass
   style: compressed
-include: ['_pages']
-kramdown:
-  input: GFM
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+# Replaces Jekyll's default list, so the defaults are repeated here
+exclude:
+  - readme.md
+  - assets/logo/README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

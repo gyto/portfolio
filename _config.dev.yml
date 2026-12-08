@@ -1,31 +1,4 @@
-title: Roman Kovtun · Lead Full Stack Engineer
-logo: Roman Kovtun
-description: >
-  Roman Kovtun is a lead full stack engineer with 10 years in web development, the last 7 on a B2B SaaS platform for aviation maintenance. React, Next.js and TypeScript on web, desktop and mobile.
+# Local overrides, loaded on top of _config.yml:
+# bundle exec jekyll serve --config _config.yml,_config.dev.yml
 baseurl: ""
-url: "https://gyto.github.io/portfolio"
-github_username:  gyto
-
-# Build settings
-#markdown: kramdown
-#theme: minima
-#plugins:
-#  - jekyll-feed
-sass:
-  sass_dir: _sass
-  style: compressed
-include: ['_pages']
-kramdown:
-  input: GFM
-
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+url: "http://127.0.0.1:4000"
