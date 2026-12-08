@@ -19,10 +19,12 @@ Web icons live at the site root: `favicon.ico`, `favicon.svg`, `apple-touch-icon
 
 | Role | HEX | RGB |
 | --- | --- | --- |
-| Ink (mark, text, rules) | `#222225` | 34 34 37 |
+| Mark ink | `#222225` | 34 34 37 |
+| Page text and rules | `#1f1b16` | 31 27 22 |
 | Accent blue | `#006b8f` | 0 107 143 |
-| Card gray | `#E5E4E7` | 229 228 231 |
-| Page teal | `#88B8B0` | 136 184 176 |
+| Card | `#fbfaf7` | 251 250 247 |
+| Page paper | `#ece9e2` | 236 233 226 |
+| App icon tile | `#E5E4E7` | 229 228 231 |
 
 ## Rules
 
