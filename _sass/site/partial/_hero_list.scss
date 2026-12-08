@@ -1,0 +1,54 @@
+.hero_list {
+    li {
+        margin-bottom : 20px;
+        position      : relative;
+        padding-left  : 30px;
+        &:before {
+            content       : '';
+            height        : 10px;
+            width         : 10px;
+            display       : block;
+            border        : 1px solid $black;
+            border-radius : 100%;
+            position      : absolute;
+            top           : 5px;
+            left          : 0;
+        }
+        h6 {
+            text-transform : uppercase;
+            letter-spacing : 2px;
+            margin-bottom  : 2px;
+            span {
+                letter-spacing : normal;
+                font-size      : 0.75rem;
+                color          : $gray;
+                font-weight    : normal;
+                text-transform : none;
+            }
+        }
+        p {
+            font-size     : 0.75rem;
+            margin-bottom : 0;
+        }
+    }
+}
+.hero_list__date {
+    float     : right;
+    font-size : 0.75rem;
+    color     : $gray;
+}
+.hero_bullets {
+    margin-top : 6px;
+    li {
+        font-size     : 0.75rem;
+        margin-bottom : 4px;
+        padding-left  : 14px;
+        &:before {
+            content : '-';
+            border  : 0;
+            height  : auto;
+            width   : auto;
+            top     : 0;
+        }
+    }
+}
