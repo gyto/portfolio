@@ -1,25 +1,38 @@
+// timeline: ring markers joined by a hairline, like entries in a logbook
 .hero_list {
+    position: relative;
     > li {
         position      : relative;
         padding-left  : 28px;
         + li {
-            margin-top: 24px;
+            margin-top: 28px;
         }
         &:before {
             content       : '';
-            height        : 10px;
-            width         : 10px;
-            border        : 1.5px solid $ink;
+            height        : 11px;
+            width         : 11px;
+            background    : $card;
+            border        : 2px solid $ink;
             border-radius : 50%;
             position      : absolute;
             top           : 6px;
             left          : 0;
+            z-index       : 1;
+        }
+        &:not(:last-child):after {
+            content: '';
+            position: absolute;
+            left: 5px;
+            top: 17px;
+            bottom: -34px;
+            width: 1px;
+            background: $hairline;
         }
     }
     h4 {
-        font-size: 16px;
+        font-size: 17px;
         font-weight: 500;
-        line-height: 22px;
+        line-height: 24px;
         margin-bottom: 4px;
     }
     p {
@@ -30,10 +43,8 @@
     }
 }
 .hero_list__note {
-    font-size: 13px;
-    font-weight: 400;
-    color: $gray;
-    margin-left: 4px;
+    @extend %mono;
+    margin-left: 8px;
 }
 .hero_list__role {
     display: flex;
@@ -45,9 +56,8 @@
         gap: 0;
     }
     time {
+        @extend %mono;
         flex: none;
-        font-size: 13px;
-        color: $gray;
     }
 }
 .hero_list p.hero_list__role {
@@ -63,7 +73,7 @@
         line-height: 22px;
         color: $ink-2;
         + li {
-            margin-top: 4px;
+            margin-top: 6px;
         }
         &:before {
             content: '';
@@ -76,7 +86,4 @@
             background: $gray;
         }
     }
-}
-.prof_skills .hero_list > li + li {
-    margin-top: 16px;
 }

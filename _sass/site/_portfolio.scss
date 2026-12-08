@@ -21,17 +21,16 @@
     > a, > div {
         display: block;
         height: 100%;
-        padding-bottom: 16px;
-        background: $white;
-        border-radius: 12px;
-        overflow: hidden;
-        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+        padding: 8px 8px 16px;
+        background: $raised;
+        border-radius: 16px;
+        box-shadow: inset 0 0 0 1px $hairline;
         text-decoration: none;
-        transition: box-shadow 150ms cubic-bezier(0.22, 1, 0.36, 1);
+        transition: background-color 150ms $ease;
     }
     > a:hover {
         color: $ink;
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        background: darken($raised, 2%);
     }
     img {
         display: block;
@@ -40,7 +39,8 @@
         aspect-ratio: 16 / 10;
         object-fit: cover;
         object-position: top;
-        border-bottom: 1px solid rgba($ink, 0.08);
+        border-radius: 8px;
+        box-shadow: 0 0 0 1px $hairline, 0 1px 2px rgba(31, 27, 22, 0.06);
         margin-bottom: 12px;
     }
 }
@@ -53,7 +53,7 @@
 .portfolio__name,
 .portfolio__meta {
     display: block;
-    padding: 0 16px;
+    padding: 0 8px;
 }
 .portfolio__name {
     font-size: 16px;
@@ -61,7 +61,6 @@
     line-height: 22px;
 }
 .portfolio__meta {
-    font-size: 13px;
-    line-height: 20px;
-    color: $gray;
+    @extend %mono;
+    margin-top: 2px;
 }

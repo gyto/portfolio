@@ -2,20 +2,27 @@
     font-size: 16px;
 }
 body {
-    font-family: 'Roboto', system-ui, sans-serif;
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
     font-size: 15px;
     line-height: 1.6;
     letter-spacing: 0;
     color: $ink;
-    background-color: $dark-green;
+    background-color: $paper;
     font-variant-numeric: tabular-nums;
+    -webkit-font-smoothing: antialiased;
+}
+%mono {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 12px;
+    line-height: 16px;
+    color: $gray;
 }
 a {
     color: $ink;
     text-decoration: underline;
     text-decoration-color: rgba($ink, 0.3);
     text-underline-offset: 3px;
-    transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1), text-decoration-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition: color 150ms $ease, text-decoration-color 150ms $ease;
     &:hover {
         color: $blue;
         text-decoration-color: currentColor;
@@ -34,4 +41,35 @@ ul {
 .icon {
     flex: none;
     display: block;
+}
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: 8px;
+    border: 1px solid $hairline;
+    background: $card;
+    color: $ink;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 150ms $ease, border-color 150ms $ease, transform 120ms $ease;
+    &:hover {
+        color: $ink;
+        background: $raised;
+    }
+    &:active {
+        transform: scale(0.98);
+    }
+}
+.button--primary {
+    background: $ink;
+    border-color: $ink;
+    color: $card;
+    &:hover {
+        color: $card;
+        background: #3a342c;
+    }
 }
