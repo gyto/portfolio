@@ -7,7 +7,7 @@ body {
     line-height: 1.6;
     letter-spacing: 0;
     color: $ink;
-    background-color: $paper;
+    background: linear-gradient($teal, $teal-light 55%, $paper) top / 100% 480px no-repeat, $paper;
     font-variant-numeric: tabular-nums;
     -webkit-font-smoothing: antialiased;
 }

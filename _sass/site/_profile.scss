@@ -61,7 +61,11 @@
     color : $blue;
     font-size: 17px;
     font-weight: 500;
-    margin-bottom: 16px;
+    margin-bottom: 4px;
+}
+.profile__status {
+    @extend %mono;
+    margin-bottom: 20px;
 }
 .profile__actions {
     display: flex;
